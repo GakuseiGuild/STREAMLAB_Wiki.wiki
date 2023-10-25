@@ -1,1 +1,1 @@
-dsdada
+All rights reserved | This template is made with gakuseiguild.com
